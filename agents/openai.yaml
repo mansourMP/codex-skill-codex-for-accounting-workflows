@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex for Accounting Workflows"
+  short_description: "Draft-first accounting support with strict review boundaries"
+  default_prompt: "Help me use Codex for safe accounting-support work like finance inbox triage, statement summaries, checklist support, and approval-aware drafting."
